@@ -69,12 +69,13 @@
 
 ## 🌱 Current Goals
 
-- 🚀 Build strong development fundamentals
-- 📱 Create modern full-stack & mobile projects
-- ☁️ Gain practical cloud & AI knowledge
-- 💼 Become freelance/internship ready
-- 🎨 Improve UI/UX & digital content skills
-- 📚 Learn consistently and document the journey
+-  Explore New tech 
+-  Build strong development fundamentals
+-  Create modern full-stack & mobile projects
+-  Gain practical cloud & AI knowledge
+-  Become freelance/internship ready
+-  Improve UI/UX & digital content skills
+-  Learn consistently and document the journey
 
 ---
 
@@ -85,11 +86,11 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+  <a href="https://www.linkedin.com/in/ayushman-mithilesh-362028331/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:ayushmanmithilesh@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
