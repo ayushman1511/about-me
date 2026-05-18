@@ -56,7 +56,7 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=000F08&title_color=FB3640&icon_color=FB3640&text_color=ffffff" />
+
 
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=000F08&ring=FB3640&fire=FB3640&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=FB3640" />
 
